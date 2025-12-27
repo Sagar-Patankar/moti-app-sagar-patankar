@@ -1,0 +1,125 @@
+<html>
+<head>
+    <title> Motivational Msg App by gr8 Kamal Sir </title>
+    <style>
+* { 
+    font-size: 40px; 
+    text-align:center; 
+}
+
+body { 
+    background-color: Seashell; 
+}
+
+h1 { 
+    background-color: FireBrick;
+    color:white;
+    border:solid; 
+    width:40%; 
+    border-color: DarkRed;
+    border-radius:30px;
+    border-width:7px;
+    margin:2% auto; 
+    padding:2%;
+    text-align:center; 
+}
+
+input[type=radio]{ 
+    height:0.8em; 
+    width:5%; 
+    padding:5%;
+    margin-left:50px;       
+}
+
+h2{
+    font-family:Segoe UI;
+}
+
+input[type="submit"] {
+  background-color: IndianRed;
+  color: white;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  padding: 10px 20px;
+  border: solid;
+  width:20%;
+  border-color: FireBrick;
+  border-width: 4px;
+}
+    </style>
+</head>
+<body>
+    <br/>
+    <h1> Motivational Msg App </h1>
+    <br/>
+    <div class="fc">
+        <form onsubmit="show()">
+            <input type="submit" value="Show Message"/>
+        </form>
+    </div>
+    <br/>
+    <h2 id="msg"></h2>
+    
+    <script>
+        function show() {
+            event.preventDefault();
+            let msg = document.getElementById("msg");
+            let messages = [
+  "JUST DO IT",
+  "YOU CAN DO IT",
+  "DO OR DIE",
+  "KEEP GOING",
+  "ALL THE BEST",
+  "YES YOU CAN",
+
+  "NEVER GIVE UP",
+  "BELIEVE IN YOURSELF",
+  "STAY FOCUSED",
+  "DREAM BIG",
+  "MAKE IT HAPPEN",
+  "KEEP MOVING",
+  "NO PAIN NO GAIN",
+  "TRUST THE PROCESS",
+  "STAY STRONG",
+  "PUSH HARDER",
+  "ONE STEP AT A TIME",
+  "DONT QUIT NOW",
+  "STAY POSITIVE",
+  "BE FEARLESS",
+  "WORK SMART",
+  "WORK HARD",
+  "YOU GOT THIS",
+  "GO FOR IT",
+  "RISE AND GRIND",
+  "STAY HUNGRY",
+  "STAY HUMBLE",
+  "BE CONSISTENT",
+  "FOCUS ON PROGRESS",
+  "SMALL WINS MATTER",
+  "KEEP HUSTLING",
+  "NEVER LOOK BACK",
+  "AIM HIGHER",
+  "STAY DISCIPLINED",
+  "KEEP LEARNING",
+  "FAIL FORWARD",
+  "TAKE THE RISK",
+  "OWN THE DAY",
+  "CHASE EXCELLENCE",
+  "DONT STOP TRYING",
+  "SUCCESS IS NEAR",
+  "MAKE YOUR MARK",
+  "BUILD YOUR FUTURE",
+  "STAY UNSTOPPABLE",
+  "PUSH YOUR LIMITS",
+  "BELIEVE AND ACT",
+  "STAY MOTIVATED",
+  "FINISH STRONG"
+];
+
+
+            let r = parseInt(Math.random() * messages.length);
+            msg.innerHTML = messages[r];
+        }
+    </script>
+</body>
+</html>
